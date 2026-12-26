@@ -76,7 +76,7 @@ if [ "$fail" -eq 0 ]; then
   echo "resmi Virtax sebelum install. Script ini tidak membuktikan Virtax jalan."
 else
   echo "HASIL: /dev/kvm TIDAK siap — STOP, jangan install. Simpan output ini"
-  echo "dan lapor Youra."
+  echo "before continuing."
 fi
 
 exit "$fail"

@@ -61,7 +61,7 @@ by printing the marker at each step.
 ## Quickstart
 
 ```bash
-git clone <this-repo> && cd forkbox
+git clone https://github.com/zfamsz/forkbox.git && cd forkbox
 
 # 1. Build the clean template (any OCI image works)
 python3 forkbox.py template --image docker.io/library/busybox:latest
